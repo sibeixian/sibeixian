@@ -1,16 +1,17 @@
-## Hi there 👋
+# 先思蓓 Sibei Xian
 
-<!--
-**sibeixian/sibeixian** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**AI 产品与数据实践**
 
-Here are some ideas to get you started:
+我在香港大学读人工智能硕士，本科在威斯康星大学麦迪逊分校学数学。做过电商渠道分析和竞品研究，也用 Python、PyTorch 和 R 做过机器学习与统计项目。我关注怎么把业务问题变成可验证的假设，再用数据判断下一步该做什么。
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 开源
+
+我会先分享可复用的 Agent Skills，再陆续在这里放出自己的 AI 产品和项目仓库。
+
+## 项目经历
+
+| 项目 | 我做了什么 |
+| --- | --- |
+| 电商渠道与竞品分析 | 汇总天猫、京东和抖音的渠道数据，跟踪销售表现，结合竞品定价和流量为选品与促销排期提供依据。 |
+| 跨城市短期天气预测 | 用 PyTorch 构建多变量时间序列的自监督模型，评估在一个城市学到的表示能否迁移到另一个城市。 |
+| 美国航班延误与取消分析 | 用 R 清洗公开航班数据，分析节假日、出行时段等因素与延误和取消的关系。 |
